@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "350653532007",
+    "project_id": "histoday-3bcc5",
+    "storage_bucket": "histoday-3bcc5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:350653532007:android:4d9354d13e3167725f11c2",
+        "android_client_info": {
+          "package_name": "com.example.firebaseapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHHlmf3J8n3taLnbeCCsgo9f20JlwF7j8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
